@@ -1,0 +1,22 @@
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Python bytecode / caches
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environments / secrets
+.env
+
+# OS files
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
