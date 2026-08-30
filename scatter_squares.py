@@ -15,5 +15,7 @@ ax.tick_params(axis='both', labelsize=14)
 ax.ticklabel_format(style='plain')
 ax.axis([0, 1100, 0, 1_100_000])
 
+
+
 # plt.show()
 plt.savefig('squares_plot1.png', bbox_inches='tight')
